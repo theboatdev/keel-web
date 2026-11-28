@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import Image from "next/image";
+=======
+>>>>>>> upstream/main
 import { BrandLoader } from "@/components/brand-loader";
 import { Header } from "@/components/header";
 import { HeroScene } from "@/components/hero-scene";
@@ -8,7 +11,11 @@ import { Faq } from "@/components/faq";
 import { ContactForm } from "@/components/contact-form";
 import { Reveal } from "@/components/motion";
 import { Icon } from "@/components/icons";
+<<<<<<< HEAD
 import { navigation } from "@/lib/content";
+=======
+import { SiteFooter } from "@/components/site-footer";
+>>>>>>> upstream/main
 
 export default function Home() {
   return (
@@ -89,7 +96,11 @@ export default function Home() {
           >
             <Reveal className="section-heading">
               <div>
+<<<<<<< HEAD
                 <span className="eyebrow">01 — ROOM TO DO MORE</span>
+=======
+                <span className="eyebrow">01 · ROOM TO DO MORE</span>
+>>>>>>> upstream/main
                 <h2 id="services-title">
                   Your expertise.
                   <br />
@@ -116,7 +127,11 @@ export default function Home() {
           <section id="why" className="why-section" aria-labelledby="why-title">
             <div className="section-shell why-inner">
               <Reveal className="why-intro">
+<<<<<<< HEAD
                 <span className="eyebrow">02 — THE KEEL DIFFERENCE</span>
+=======
+                <span className="eyebrow">02 · THE KEEL DIFFERENCE</span>
+>>>>>>> upstream/main
                 <h2 id="why-title">
                   An extension of
                   <br />
@@ -177,7 +192,11 @@ export default function Home() {
               <Reveal className="section-heading">
                 <div>
                   <span className="eyebrow light">
+<<<<<<< HEAD
                     03 — A CLEAR PATH FORWARD
+=======
+                    03 · A CLEAR PATH FORWARD
+>>>>>>> upstream/main
                   </span>
                   <h2 id="how-title">
                     Simple from the <em>first call.</em>
@@ -234,7 +253,11 @@ export default function Home() {
             aria-labelledby="faq-title"
           >
             <Reveal className="faq-heading">
+<<<<<<< HEAD
               <span className="eyebrow">04 — A LITTLE MORE CLARITY</span>
+=======
+              <span className="eyebrow">04 · A LITTLE MORE CLARITY</span>
+>>>>>>> upstream/main
               <h2 id="faq-title">
                 Good questions.
                 <br />
@@ -289,6 +312,7 @@ export default function Home() {
             </a>
           </div>
         </main>
+<<<<<<< HEAD
         <footer className="site-footer">
           <div className="section-shell">
             <div className="footer-top">
@@ -327,6 +351,9 @@ export default function Home() {
             </div>
           </div>
         </footer>
+=======
+        <SiteFooter />
+>>>>>>> upstream/main
       </div>
     </>
   );
