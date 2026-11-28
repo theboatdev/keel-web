@@ -3,11 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-<<<<<<< HEAD
-=======
     "growth": "node scripts/growth_cli.mjs",
     "test:seo": "node --test scripts/seo/*.test.mjs",
->>>>>>> upstream/main
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -15,14 +12,6 @@
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
-<<<<<<< HEAD
-    "next": "^16.4.5",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
-    "@animate-ui/react": "latest",
-    "@base-ui/react": "latest",
-    "motion": "latest"
-=======
     "@animate-ui/react": "latest",
     "@base-ui/react": "latest",
     "@next/env": "^16.4.5",
@@ -36,7 +25,6 @@
     "react-dom": "^19.2.4",
     "sanity": "^5.31.2",
     "styled-components": "^6.6.0"
->>>>>>> upstream/main
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

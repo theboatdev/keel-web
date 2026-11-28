@@ -4,7 +4,7 @@ A responsive Next.js App Router website based on `Keel Talent Home.html`, with A
 
 ## Run
 
-Requires Node.js 20.9+ and npm.
+Requires Node.js 22.20+ and npm. The `.nvmrc` file selects Node.js 22 for local development and Netlify builds.
 
 ```sh
 npm install
@@ -40,15 +40,6 @@ Commit the generated `package-lock.json` after the first successful installation
 - `app/globals.css`: responsive layout, typography, palette, and loading animation.
 - `public/brand`: assets extracted from the supplied HTML.
 
-<<<<<<< HEAD
-## Verification and environment limits
-
-Source syntax and local imports pass checks. A supplementary offline type contract check passed against cached React, Motion, Next.js, and the documented Base UI component APIs; it does not verify the installed Animate UI package.
-
-The environment cannot resolve registry.npmjs.org, so dependency installation, the production build, and full runtime checks remain pending. Local HTTP server binding is sandbox-blocked, and browser policy rejects local file previews, so visual browser QA also remains pending. No deployment was performed.
-
-Run the commands above in a network-enabled development environment to finish verification. Dependency tags for Animate UI, Base UI, and Motion resolve to their latest stable releases on first install.
-=======
 ## Blog and Sanity
 
 - Open `/studio` to create authors, categories, and posts.
@@ -72,7 +63,6 @@ The default Turbopack production build hits an environment restriction while bin
 The Webpack fallback (`npm run build -- --webpack`) passed with network access, including Sanity-backed page generation. Its sandbox run could not resolve Sanity during prerendering; use network access when building against the live CMS. CMS error logging excludes raw request objects to keep authentication headers out of logs.
 
 Dependency tags for Animate UI, Base UI, and Motion resolve to their latest stable releases on first install.
->>>>>>> upstream/main
 
 ## References
 
@@ -80,10 +70,7 @@ Dependency tags for Animate UI, Base UI, and Motion resolve to their latest stab
 - [Animate UI](https://animate-ui.com/docs)
 - [Animate UI tabs](https://animate-ui.com/docs/primitives/base-ui/tabs)
 - [Animate UI accordion](https://animate-ui.com/docs/primitives/base-ui/accordion)
-<<<<<<< HEAD
-=======
 
 ## Published journal
 
 The blog uses the homepage header, footer, fonts and palette. On 2026-11-21, the revised article “What tasks can a legal assistant handle?” was published in Sanity and verified without em dashes. A production Webpack build generated `/blog` and `/blog/what-tasks-can-a-legal-assistant-handle`. The current public domain is on Netlify; deploying the repository update there requires hosting access.
->>>>>>> upstream/main

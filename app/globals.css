@@ -1,7 +1,5 @@
 @import "tailwindcss";
 
-<<<<<<< HEAD
-=======
 .blog-page {
   min-height: 100vh;
   background: var(--ivory);
@@ -134,7 +132,6 @@
   .article-cta { margin-top: 60px; }
 }
 
->>>>>>> upstream/main
 @font-face {
   font-family: Geist;
   src: url("/brand/geist-latin.woff2") format("woff2");

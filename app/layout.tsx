@@ -3,10 +3,7 @@ import { Providers } from "@/app/providers";
 import "./globals.css";
 
 export const metadata: Metadata = {
-<<<<<<< HEAD
-=======
   metadataBase: new URL("https://keeltalentgroup.com"),
->>>>>>> upstream/main
   title: "Keel Talent | Specialist Legal & Compliance Support",
   description:
     "Dedicated, legally trained team members for your firm. Carefully vetted law graduates, trained on your systems and supported by Keel Talent.",
